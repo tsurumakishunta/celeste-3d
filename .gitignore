@@ -1,0 +1,5 @@
+# Only the standalone gallery and its documentation belong here.
+/*
+!/.gitignore
+!/README.md
+!/Celeste_Lite.html
